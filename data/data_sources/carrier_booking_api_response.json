@@ -1,0 +1,14 @@
+{
+    "CARRIER_ID": {
+        "value": "CAR-DELTA",
+        "description": "Carrier Identifier"
+    },
+    "AVAILABLE_SLOTS": {
+        "value": [
+            "2025-11-28T09:00:00Z",
+            "2025-11-28T14:00:00Z",
+            "2025-11-29T10:00:00Z"
+        ],
+        "description": "Available Time Slots for Booking"
+    }
+}
