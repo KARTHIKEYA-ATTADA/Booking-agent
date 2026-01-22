@@ -1,0 +1,85 @@
+{
+    "booking_id": "BKG-615002",
+    "shipment_id": "SHP-20251127-001",
+    "created_at": "2026-01-07T05:20:00.720208Z",
+    "events": [
+        {
+            "timestamp": "2026-01-07T05:17:48.047357Z",
+            "event_type": "CARRIER_SELECTION_LOADED",
+            "details": "Carrier selection data retrieved successfully",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.055069Z",
+            "event_type": "VALIDATION_PASSED",
+            "details": "Carrier selection validation successful",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.077380Z",
+            "event_type": "SLOTS_RETRIEVED",
+            "details": "Retrieved 3 available slots",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.077882Z",
+            "event_type": "SLOT_SELECTED",
+            "details": "Slot selected: 2025-11-28T09:00:00Z",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.078390Z",
+            "event_type": "BOOKING_CONFIRMED",
+            "details": "Booking confirmed with reference: BKG-615002",
+            "booking_reference": "BKG-615002"
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.078894Z",
+            "event_type": "TMS_UPDATED",
+            "details": "TMS booking status updated successfully",
+            "booking_reference": "BKG-615002"
+        },
+        {
+            "timestamp": "2026-01-07T05:17:48.092233Z",
+            "event_type": "BOOKING_COMPLETED",
+            "details": "Booking process completed successfully",
+            "booking_reference": "BKG-615002"
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.688754Z",
+            "event_type": "CARRIER_SELECTION_LOADED",
+            "details": "Carrier selection data retrieved successfully",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.716099Z",
+            "event_type": "VALIDATION_PASSED",
+            "details": "Carrier selection validation successful",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.717232Z",
+            "event_type": "SLOTS_RETRIEVED",
+            "details": "Retrieved 3 available slots",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.717569Z",
+            "event_type": "SLOT_SELECTED",
+            "details": "Slot selected: 2025-11-28T09:00:00Z",
+            "booking_reference": null
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.717885Z",
+            "event_type": "BOOKING_CONFIRMED",
+            "details": "Booking confirmed with reference: BKG-615002",
+            "booking_reference": "BKG-615002"
+        },
+        {
+            "timestamp": "2026-01-07T05:20:00.718206Z",
+            "event_type": "TMS_UPDATED",
+            "details": "TMS booking status updated successfully",
+            "booking_reference": "BKG-615002"
+        }
+    ]
+}
